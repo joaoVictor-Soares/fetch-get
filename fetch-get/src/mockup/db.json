@@ -1,0 +1,19 @@
+{
+    "users": [
+        {
+            "id":"1",
+            "name":"Antônio da Silva",
+            "email":"antonio@gmail.com"
+        },
+        {
+            "id":"2",
+            "name":"Maria da Costa",
+            "email":"maria@gmail.com"
+        },
+        {
+            "id":"3",
+            "name":"José Santos",
+            "email":"ze@gmail.com"
+        }
+    ]
+}
